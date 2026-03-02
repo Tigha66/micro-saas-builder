@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MicroSaaSBuilder - Build & Launch Fast</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    .gradient-bg { background: linear-gradient(135deg, #0f172a 0%, #7c3aed 50%, #0f172a 100%); }
+    .gradient-text { background: linear-gradient(135deg, #a78bfa, #8b5cf6, #7c3aed); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .card-glow { box-shadow: 0 0 40px rgba(139, 92, 246, 0.15); }
+  </style>
+</head>
+<body class="bg-gray-950 text-white">
+  <nav class="fixed top-0 w-full z-50 bg-gray-950/80 backdrop-blur-lg border-b border-gray-800">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <div class="flex items-center gap-2">
+        <div class="w-10 h-10 bg-gradient-to-br from-purple-500 to-purple-700 rounded-xl flex items-center justify-center">
+          <i class="fas fa-rocket text-white"></i>
+        </div>
+        <span class="text-xl font-bold">MicroSaaSBuilder</span>
+      </div>
+      <a href="#products" class="bg-purple-500 px-5 py-2 rounded-full font-medium hover:bg-purple-400">View Products</a>
+    </div>
+  </nav>
+
+  <section class="gradient-bg min-h-screen flex items-center justify-center pt-20">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+      <div class="inline-flex items-center gap-2 bg-purple-500/20 px-4 py-2 rounded-full text-sm mb-8">
+        <span class="w-2 h-2 bg-purple-400 rounded-full animate-pulse"></span>
+        <span>Build Fast, Launch Faster</span>
+      </div>
+      <h1 class="text-5xl md:text-7xl font-bold mb-6">Build Micro-SaaS<br><span class="gradient-text">Products Fast</span></h1>
+      <p class="text-xl text-gray-300 mb-10 max-w-2xl mx-auto">Identify problems, build MVPs, launch to niche communities. Use OpenClaw to code faster. $500-50k+/mo potential.</p>
+      <a href="#process" class="bg-purple-500 text-white px-8 py-4 rounded-full font-bold hover:bg-purple-400">Start Building</a>
+    </div>
+  </section>
+
+  <section id="process" class="py-24 bg-gray-900">
+    <div class="max-w-4xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-12">How It Works</h2>
+      <div class="space-y-6">
+        <div class="flex items-center gap-6 bg-gray-800 p-6 rounded-xl">
+          <div class="w-12 h-12 bg-purple-500 rounded-full flex items-center justify-center font-bold text-xl">1</div>
+          <div>
+            <h3 class="font-bold text-lg">Identify Problem</h3>
+            <p class="text-gray-400">Find a specific pain point in a niche community.</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-6 bg-gray-800 p-6 rounded-xl">
+          <div class="w-12 h-12 bg-purple-500 rounded-full flex items-center justify-center font-bold text-xl">2</div>
+          <div>
+            <h3 class="font-bold text-lg">Build MVP</h3>
+            <p class="text-gray-400">Rapid prototype using OpenClaw coding capabilities.</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-6 bg-gray-800 p-6 rounded-xl">
+          <div class="w-12 h-12 bg-purple-500 rounded-full flex items-center justify-center font-bold text-xl">3</div>
+          <div>
+            <h3 class="font-bold text-lg">Launch</h3>
+            <p class="text-gray-400">Landing page + payments (Stripe/Gumroad). Target community.</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-6 bg-gray-800 p-6 rounded-xl">
+          <div class="w-12 h-12 bg-green-500 rounded-full flex items-center justify-center font-bold text-xl">4</div>
+          <div>
+            <h3 class="font-bold text-lg">Iterate</h3>
+            <p class="text-gray-400">Based on user feedback. Grow MRR.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="products" class="py-24 bg-gray-950">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-12">Active Products</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-gray-800 rounded-2xl p-6 border border-gray-700">
+          <h3 class="font-bold text-lg mb-2">Product 1</h3>
+          <p class="text-gray-400 text-sm mb-4">Description here</p>
+          <div class="flex justify-between text-sm">
+            <span class="text-purple-400">MRR: $0</span>
+            <span class="text-gray-500">Status: Idea</span>
+          </div>
+        </div>
+        <div class="bg-gray-800 rounded-2xl p-6 border border-gray-700">
+          <h3 class="font-bold text-lg mb-2">Product 2</h3>
+          <p class="text-gray-400 text-sm mb-4">Description here</p>
+          <div class="flex justify-between text-sm">
+            <span class="text-purple-400">MRR: $0</span>
+            <span class="text-gray-500">Status: Building</span>
+          </div>
+        </div>
+        <div class="bg-gray-800 rounded-2xl p-6 border border-gray-700">
+          <h3 class="font-bold text-lg mb-2">Product 3</h3>
+          <p class="text-gray-400 text-sm mb-4">Description here</p>
+          <div class="flex justify-between text-sm">
+            <span class="text-purple-400">MRR: $0</span>
+            <span class="text-gray-500">Status: Idea</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-24 bg-gradient-to-r from-purple-600 to-purple-500">
+    <div class="max-w-3xl mx-auto px-6 text-center">
+      <h2 class="text-4xl font-bold mb-4">Start Building</h2>
+      <p class="text-xl text-purple-100 mb-8">Have an idea? Let's build it.</p>
+      <a href="mailto:tigha66@gmail.com?subject=MicroSaaS%20Idea" class="inline-block bg-white text-purple-700 px-10 py-4 rounded-full font-bold text-lg">Share Your Idea</a>
+    </div>
+  </section>
+
+  <footer class="bg-gray-950 py-8 text-center text-gray-500">
+    <p>© 2026 MicroSaaSBuilder. Build Fast.</p>
+  </footer>
+</body>
+</html>
